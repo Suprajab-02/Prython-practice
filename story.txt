@@ -1,0 +1,11 @@
+Today I went to the zoo with my best friend, <person_name>.
+We saw a <adjective> <animal> jumping up and down in its tree.
+It <past_tense_verb> through the large tunnel that led to its <adjective> <place>.
+I got some peanuts and passed them to a gigantic <adjective> <animal>,
+which promptly <past_tense_verb> them right out of my hand!
+
+Then we watched a <noun> doing tricks on a <adjective> bike.
+Later, we visited the gift shop and bought a <adjective> <object> for <person_name>.
+We ended our day by eating <food> and drinking <drink> near the <noun> exhibit.
+
+It was a(n) <adjective> day at the zoo — one I’ll never forget!
